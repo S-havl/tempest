@@ -5,7 +5,7 @@
 ![100% Human Code](https://img.shields.io/badge/Engineering-Deliberate-9D4EDD?style=flat-square&labelColor=000000)
 ![Zero Vibe Coding](https://img.shields.io/badge/AI_Assistance-None-9D4EDD?style=flat-square&labelColor=000000)
 
-TEMPEST is a framework for covert physical exfiltration and microarchitectural side-channel attacks on air-gapped computers (Under development).
+TEMPEST is a framework for covert physical exfiltration and microarchitectural side-channel attacks on air-gapped computers.
 
 The core focus of this project is the research and comprehension of computer microarchitecture, exploring how it can be leveraged and manipulated to meet custom requirements—essentially forcing the hardware to perform tasks for which it was never originally designed.
 
