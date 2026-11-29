@@ -2,7 +2,7 @@ CC := gcc
 CFLAGS := -O3 -mclflushopt -Iinclude 
 TARGET := tempest
 
-SRC := src/main.c
+SRC := core/main.c
 OBJ := $(SRC:.c=.o)
 
 FORMAT_FILES := $(shell find . -type d -name '$(BUILD)' -prune -false -o -type f \( -name '*.c' -o -name '*.h' \))
