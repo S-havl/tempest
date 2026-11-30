@@ -42,7 +42,7 @@ Cache bypass completed successfully. Value read from RAM: 50
 .
 ├── arch/               # Architecture-specific source code
 ├── include/            # Implementation of all auxiliary functions
-├── src/                # Project source code and calculation benchmarks
+├── core/               # Project source code and calculation benchmarks
 ├── LICENSE             # Project license
 ├── Makefile            # Project build automation
 └── README.md           # Project documentation
